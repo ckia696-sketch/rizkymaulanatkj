@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html>
+   <head>
+      <title></title>
+   </head>
+   
+   <body>
+      
+      <h3>Uzumaki Naruto</h3>  
+      
+      
+           
+      <marquee direction="left"scrollamount="50" >
+      <img width="50%" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d99058bc-4994-4c33-9892-b356860d2de8/d620ywz-0a820cfd-dff1-45fc-bf7b-99217301ea4d.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2Q5OTA1OGJjLTQ5OTQtNGMzMy05ODkyLWIzNTY4NjBkMmRlOFwvZDYyMHl3ei0wYTgyMGNmZC1kZmYxLTQ1ZmMtYmY3Yi05OTIxNzMwMWVhNGQuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6aTEoyuHCy1jPwA5OVQXs-G1grzzoQGFcjFdit0RX4Q"> 
+      </marquee>
+      
+      
+      
+      <u>Underline</u><br>
+      <b>Bold</b><br>
+      <i>Italics</i><br>
+      
+      <hr>
+      <br><br><br>
+      
+      <h3>Kyyyyy</h3>
+      
+      <ol>
+         <li>Mauuuu</li>
+         <li>laaaaaa</li>
+         <li>naaaaaa</li>
+      </ol>
+      
+      
+      
+      <h3>Kyyyyy</h3>
+      
+      <ul>
+         <li>Mauuuu</li>
+         <li>laaaaaa</li>
+         <li>naaaaaa</li>
+      </ul>
+      
+      
+      
+      
+      
+      
+   </body>
+   
+   
+</html>
